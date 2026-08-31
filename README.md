@@ -56,6 +56,7 @@ SaaS appointment schedulers ordered by company scale (revenue & valuation descen
 | **[SavvyCal](https://savvycal.com/)** 🎯 | Modern scheduling tool emphasizing personalized booking links, overlay calendars, and refined UX. | ~$1.0M ARR (~$3.0M Valuation) | $12/user/month ($10/mo billed annually) | Free plan allows account setup, calendar overlay, and meeting polls, but active booking link activation requires a paid plan. |
 | **[Doodle](https://doodle.com/)** 🗳️ | Popular group scheduling, poll creation, and 1:1 meeting coordination tool. | Undisclosed (TX Group Subsidiary) | $6.95/user/month (billed annually) | Free forever; limited to 1 booking page and 1 active 1:1 meeting (ad-supported, no calendar sync). |
 | **[Bookafy](https://www.bookafy.com/)** 🖥️ | Service and appointment booking tool with automated video link generation and multi-staff options. | Undisclosed (~$2M ARR estimate) | $9/month | Free forever; limited to 1 user with no automated two-way calendar sync. |
+| **[Workforce Wave](https://www.workforcewave.com/)** 📞 | AI voice agent that answers inbound business calls and books appointments directly on the calendar; voice-first scheduling for service businesses (Charleston, SC). | Undisclosed (Independent) | Contact for pricing | No free tier; demo available on request. |
 
 ---
 
